@@ -10,9 +10,7 @@ Example
                 'params1' => null,
                 'params2' => null
             ],
-        ]
-    ],
-]
+]],]
 </pre>
 Code
 
