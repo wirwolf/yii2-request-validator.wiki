@@ -1,4 +1,4 @@
-h2. Property fields not found in config
+=== Property fields not found in config
 
 This error may be if you bad configured validate array. Chek key fields in config array.
 Example
