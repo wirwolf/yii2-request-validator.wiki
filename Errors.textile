@@ -14,3 +14,8 @@ Example
     ],
 ]
 @
+Code
+
+@your code goes in here@
+
+Note: There can't be empty lines in the block of code.
